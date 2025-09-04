@@ -1,0 +1,521 @@
+[
+    {
+        "solicitud_numero": "2025-0007824",
+        "solicitante": {
+            "nombre": "Allan Andrés Monge Láscarez",
+            "estado_civil": "soltero",
+            "cedula": "205970595",
+            "domicilio": "San Rafael Barrio Lourdes, Alajuela, Costa Rica"
+        },
+        "tipo_marca": "marca de comercio y servicios",
+        "clases": [
+            20,
+            40
+        ],
+        "descripcion": {
+            "20": "Muebles de lujo",
+            "40": "Fabricación de muebles de lujo por encargo"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-07-22",
+        "fecha_publicacion": "2025-08-07",
+        "registrador": "Alex Villegas Méndez",
+        "codigo_interno": "IN2025985232"
+    },
+    {
+        "solicitud_numero": "2025-0008107",
+        "solicitante": {
+            "nombre": "Steven Francisco Rojas Espinoza",
+            "estado_civil": "soltero",
+            "cedula": "206840806",
+            "domicilio": "Costa Rica Guanacaste Matapalo de Abangares 175 metros oeste del Pozo de Agua, Guanacaste, Costa Rica"
+        },
+        "tipo_marca": "marca de comercio",
+        "clases": [],
+        "descripcion": {
+            "general": "Hielo"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-14",
+        "fecha_publicacion": "2025-08-19",
+        "registrador": "Alex Villegas Méndez",
+        "codigo_interno": "IN2025985233"
+    },
+    {
+        "solicitud_numero": "2025-0008933",
+        "solicitante": {
+            "nombre": "Bryan Molina Brenes",
+            "estado_civil": "soltero",
+            "cedula": "118140380",
+            "domicilio": "Montes de Oca, San Pedro, Barrio Lourdes, Torre SP Lourdes, San José, Costa Rica"
+        },
+        "tipo_marca": "nombre comercial",
+        "clases": [],
+        "descripcion": {
+            "general": "Establecimiento comercial dedicado a un estudio de entrenamiento de fuerza con guía semipersonal. Ubicado en San José, Curridabat, Curridabat, barrio Guayabos, Plaza 221, 50 metros al norte de la línea del tren."
+        },
+        "reservas": "Azul y blanco",
+        "fecha_presentacion": "2025-08-18",
+        "fecha_publicacion": "2025-08-19",
+        "registrador": "Isela Chango Trejos",
+        "codigo_interno": "IN2025985248"
+    },
+    {
+        "solicitud_numero": "2025-0007027",
+        "solicitante": {
+            "nombre": "Katherine Portuguez Cabezas",
+            "estado_civil": "casada",
+            "cedula": "303400605",
+            "domicilio": "Quebradilla, Condominio Nobleza de Coris, H-43, Cartago, Costa Rica"
+        },
+        "tipo_marca": "marca de fábrica y comercio",
+        "clases": [
+            28
+        ],
+        "descripcion": {
+            "general": "Peluches y mantitas de apego."
+        },
+        "reservas": "De los colores: blanco, beige y negro",
+        "fecha_presentacion": "2025-07-03",
+        "fecha_publicacion": "2025-07-04",
+        "registrador": "Grettel Solís Fernández",
+        "codigo_interno": "IN2025985264"
+    },
+    {
+        "solicitud_numero": "2025-0008586",
+        "solicitante": {
+            "nombre": "Sung Kyung Kim",
+            "estado_civil": "no especificado",
+            "cedula": "141000026530",
+            "domicilio": "Av.14, C. 11 y 13, San José, Costa Rica"
+        },
+        "tipo_marca": "marca de fábrica",
+        "clases": [
+            11
+        ],
+        "descripcion": {
+            "11": "Cocinas portátiles a gas, con su respectivo contenedor de gas reemplazable"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-07",
+        "fecha_publicacion": "2025-08-12",
+        "registrador": "Jamie Phillips Guardado",
+        "codigo_interno": "IN2025985273"
+    },
+    {
+        "solicitud_numero": "2025-0008807",
+        "solicitante": {
+            "nombre": "Juan Carlos Jiménez Ortega",
+            "estado_civil": "no especificado",
+            "cedula": "3-0306-0113",
+            "domicilio": "Cartago, Tejar de El Guarco, 75 metros este del Puente de Tejar, Cartago, Costa Rica, Costa Rica"
+        },
+        "tipo_marca": "marca de servicios",
+        "clases": [
+            41
+        ],
+        "descripcion": {
+            "general": "Actividades deportivas y recreativas; Actividades culturales; montaje de competiciones deportivas; Organización de acontecimientos y competiciones deportivos; organización de actividades recreativas en grupo; Organización de carreras de ciclistas; Organización de carreras de atletismo; Organización de competiciones relacionadas al deporte; Organización de eventos ciclistas; Organización de eventos deportivos y competiciones; Organización de salidas recreativas."
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-13",
+        "fecha_publicacion": "2025-08-14",
+        "registrador": "Milena Marín Jiménez",
+        "codigo_interno": "IN2025985274"
+    },
+    {
+        "solicitud_numero": "2025-0008955",
+        "solicitante": {
+            "nombre": "Rubén David Rodríguez Pérez",
+            "estado_civil": "divorciado",
+            "cedula": "111650365",
+            "domicilio": "Corralillo, San Juan sur 250m este del Cementerio, Cartago, Costa Rica"
+        },
+        "tipo_marca": "marca de servicios",
+        "clases": [
+            38
+        ],
+        "descripcion": {
+            "38": "Servicios de comunicación por medios electrónicos"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-18",
+        "fecha_publicacion": "2025-08-19",
+        "registrador": "Rina Ruiz Mata",
+        "codigo_interno": "IN2025985286"
+    },
+    {
+        "solicitud_numero": "2025-0007907",
+        "solicitante": {
+            "nombre": "Eugenia María Zamora Chavarría",
+            "estado_civil": "no especificado",
+            "cedula": "104740960",
+            "domicilio": "Carmen, Calle 15 Avenida 1 y 3, costado oeste del Parque Nacional, Apdo. 2163-1000, San José, Costa Rica"
+        },
+        "tipo_marca": "marca de servicios",
+        "clases": [
+            45
+        ],
+        "descripcion": {
+            "45": "Verificación de identidad y servicios de validación de identidades"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-07-23",
+        "fecha_publicacion": "2025-07-31",
+        "registrador": "Viviana Quesada Morales",
+        "codigo_interno": "IN2025985344"
+    },
+    {
+        "solicitud_numero": "2025-0008518",
+        "solicitante": {
+            "nombre": "Pablo Antonio Biolley Aymerich",
+            "estado_civil": "no especificado",
+            "cedula": "107830644",
+            "domicilio": "San Carlos, La Fortuna, contiguo a la Delegación de Oficina de Policía de Tránsito, Costa Rica"
+        },
+        "tipo_marca": "marca de servicios",
+        "clases": [
+            41
+        ],
+        "descripcion": {
+            "41": "Servicios relacionados con actividades deportivas de pádel"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-06",
+        "fecha_publicacion": "2025-08-07",
+        "registrador": "Ivonne Mora Ortega",
+        "codigo_interno": "IN2025985359"
+    },
+    {
+        "solicitud_numero": "2025-0008519",
+        "solicitante": {
+            "nombre": "Markus Mormels Grob",
+            "estado_civil": "no especificado",
+            "cedula": "111990990",
+            "domicilio": "Santa Ana, de la Iglesia Católica 200 metros al este, 75 metros norte, Plaza Koros, segundo piso Oficinas 9 y 10 de ALS, San José, Costa Rica"
+        },
+        "tipo_marca": "marca de servicios",
+        "clases": [
+            43
+        ],
+        "descripcion": {
+            "43": "Servicios de restaurante"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-06",
+        "fecha_publicacion": "2025-08-07",
+        "registrador": "Viviana Quesada Morales",
+        "codigo_interno": "IN2025985360"
+    },
+    {
+        "solicitud_numero": "2025-0008520",
+        "solicitante": {
+            "nombre": "Adrián Gerardo Alvarado Bolaños",
+            "estado_civil": "no especificado",
+            "cedula": "113670425",
+            "domicilio": "Montes de Oca, Los Yoses, setenta y cinco al este del Bufete Andre Tinoco, Oficinas de Central Law, San José, Costa Rica"
+        },
+        "tipo_marca": "marca de servicios",
+        "clases": [
+            37
+        ],
+        "descripcion": {
+            "37": "Servicios de taller y mantenimiento de vehículos"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-06",
+        "fecha_publicacion": "2025-08-07",
+        "registrador": "Kimberly Arick Alvarado",
+        "codigo_interno": "IN2025985361"
+    },
+    {
+        "solicitud_numero": "2025-0008611",
+        "solicitante": {
+            "nombre": "Andrés Felipe Henao Torres",
+            "estado_civil": "no especificado",
+            "cedula": "8-0111-0681",
+            "domicilio": "San José, Montes De Oca, San Pedro, Condominio DEN7, San José, Costa Rica"
+        },
+        "tipo_marca": "marca de servicios",
+        "clases": [
+            35,
+            45
+        ],
+        "descripcion": {
+            "35": "Servicios de administración relacionadas con transacciones y registros financieros, contabilidad, servicios de personal y reclutamiento, servicios de auditoría, servicios de consultas y preparación de impuestos",
+            "45": "Servicios de consultoría en Propiedad Intelectual"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-08",
+        "fecha_publicacion": "2025-08-20",
+        "registrador": "Grettel Solís Fernández",
+        "codigo_interno": "IN2025985375"
+    },
+    {
+        "solicitud_numero": "2025-0008920",
+        "solicitante": {
+            "nombre": "Francinie Ariana Castro Morales",
+            "estado_civil": "mayor de edad",
+            "cedula": "115560305",
+            "domicilio": "San José, Goicoechea, Mata de Plátano, Condominio La Estefana, casa número GEA 33, San José, Costa Rica"
+        },
+        "tipo_marca": "marca de fábrica y comercio",
+        "clases": [
+            16
+        ],
+        "descripcion": {
+            "16": "Productos confeccionados con materiales de cartón y papel, productos para usos doméstico y para oficinas (NO muebles), tales como bolsas de papel, artículos de papelería para oficina que no son muebles, productos para material de dibujo y para artistas como pinceles, acuarelas, crayones, plastilina, tiza pastel, tiza óleo pastel, tarjetas, tarjeterías, litografías, tintas, moldes"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-18",
+        "fecha_publicacion": "2025-08-19",
+        "registrador": "Katherine Jiménez Tenorio",
+        "codigo_interno": "IN2025985394"
+    },
+    {
+        "solicitud_numero": "2025-0008555",
+        "solicitante": {
+            "nombre": "Freddy Fernando Cabrera Baltodano",
+            "estado_civil": "soltero",
+            "cedula": "116560191",
+            "domicilio": "Alajuelita del CTP 100 mts norte Urb. Juan Pablo II, San José, Costa Rica"
+        },
+        "tipo_marca": "nombre comercial",
+        "clases": [],
+        "descripcion": {
+            "general": "Un establecimiento comercial dedicado a un supermercado destinado a la venta de abarrotes, carnes, verduras, artículos bazar, alimentos para animales, fragancias, licores, alimentos preparados, medicamentos de venta libre y productos básicos de ferretería, ubicado en San José, Alajuelita, Centro, del Banco Popular 25 metros sur."
+        },
+        "reservas": "de los colores: rojo, blanco y negro",
+        "fecha_presentacion": "2025-08-06",
+        "fecha_publicacion": "2025-08-07",
+        "registrador": "Isela Chango Trejos",
+        "codigo_interno": "IN2025985413"
+    },
+    {
+        "solicitud_numero": "2025-0008653",
+        "solicitante": {
+            "nombre": "Freddy Cabrera Baltodano",
+            "estado_civil": "soltero",
+            "cedula": "116560191",
+            "domicilio": "Alajuelita, del CTP 100 mts. norte Urb. Juan Pablo II, Costa Rica"
+        },
+        "tipo_marca": "marca de servicios",
+        "clases": [
+            35
+        ],
+        "descripcion": {
+            "general": "Supermercado destinado a la venta de abarrotes, carnes, verduras, artículos bazar, alimento para animales, fragancias, licores, alimentos preparados, medicamentos de venta libre y productos básicos de ferretería."
+        },
+        "reservas": "De los colores: rojo, blanco y negro",
+        "fecha_presentacion": "2025-08-08",
+        "fecha_publicacion": "2025-08-11",
+        "registrador": "Katherine Jiménez Tenorio",
+        "codigo_interno": "IN2025985414"
+    },
+    {
+        "solicitud_numero": "2025-0007749",
+        "solicitante": {
+            "nombre": "Luis Diego Acuña Vega",
+            "estado_civil": "no especificado",
+            "cedula": "111510238",
+            "domicilio": "280 Chestnut Ave, Westmont, Illinois 60559, Estados Unidos de América"
+        },
+        "tipo_marca": "Marca de fábrica y comercio",
+        "clases": [
+            28
+        ],
+        "descripcion": {
+            "general": "juguetes de peluche; muñecas"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-07-21",
+        "fecha_publicacion": "2025-07-30",
+        "registrador": "Jamie Phillips Guardado",
+        "codigo_interno": "IN2025985425"
+    },
+    {
+        "solicitud_numero": "2025-0008290",
+        "solicitante": {
+            "nombre": "Pricilla María Escoto Ortiz",
+            "estado_civil": "no especificado",
+            "cedula": "303920716",
+            "domicilio": "Condominio Santa Ana Park. Quintas Don Lalo. Pozos, Santa Ana, Santa Ana, Costa Rica"
+        },
+        "tipo_marca": "Marca de Comercio",
+        "clases": [
+            12
+        ],
+        "descripcion": {
+            "12": "Bicicletas a pedales, Bicicletas de carreras, Bicicletas de carreras para carretera"
+        },
+        "reservas": "Letras negras sobre fondo blanco. Con el nombre de la marca. El logo representa una una B de Berria y otra de Bikes es un diseño sobrio que enmarca toda actividad relacionada al cicilismo en Costa Rica",
+        "fecha_presentacion": "2025-07-30",
+        "fecha_publicacion": "2025-08-14",
+        "registrador": "Walter Alfaro González",
+        "codigo_interno": "IN2025985426"
+    },
+    {
+        "solicitud_numero": "2025-0008905",
+        "solicitante": {
+            "nombre": "Luis Diego Acuña Vega",
+            "estado_civil": "no especificado",
+            "cedula": "111510238",
+            "domicilio": "8235 Forsyth Blvd., Clayton, Missouri 63105, Estados Unidos De América"
+        },
+        "tipo_marca": "Marca de Fábrica y Comercio",
+        "clases": [
+            9
+        ],
+        "descripcion": {
+            "9": "baterías"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-18",
+        "fecha_publicacion": "2025-08-19",
+        "registrador": "Richard Valerin Castro",
+        "codigo_interno": "IN2025985428"
+    },
+    {
+        "solicitud_numero": "2025-0007917",
+        "solicitante": {
+            "nombre": "Luis Diego Acuña Vega",
+            "estado_civil": "no especificado",
+            "cedula": "111510238",
+            "domicilio": "539 US highway 15, Williamsport, Pennsylvania 17701, Estados Unidos de América"
+        },
+        "tipo_marca": "Marca de Comercio y Servicios",
+        "clases": [
+            25,
+            26,
+            41
+        ],
+        "descripcion": {
+            "25": "Ropa, a saber, camisetas, camisas estilo polo, camisas de manga larga estilo oxford, camisas mezclilla y estilo vaqueras, camisetas de béisbol y sóftbol, ¿¿chaquetas tipo pulóver, chaquetas con cremallera, chaquetas cortavientos, chaquetas de lana o forro polar, gorras de béisbol, vinchas para el sudor, suéteres, pantalones deportivos, corbatas, muñequeras, bandas para el cabello (vestimenta deportiva), guantes, pijamas, conjuntos deportivos, sudaderas, uniformes de béisbol y zapatos de béisbol",
+            "26": "Parches de tela para ropa",
+            "41": "Organización y prestación de actividades deportivas juveniles, cuya naturaleza sea programas planificados de béisbol y sóftbol, ¿¿para desarrollar y fomentar el espíritu deportivo, el juego limpio y la capacidad atlética en los jóvenes"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-07-23",
+        "fecha_publicacion": "2025-07-24",
+        "registrador": "Viviana Quesada Morales",
+        "codigo_interno": "IN2025985429"
+    },
+    {
+        "solicitud_numero": "2025-0008997",
+        "solicitante": {
+            "nombre": "María Cecilia Moya Corrales",
+            "estado_civil": "soltera",
+            "cedula": "305190681",
+            "domicilio": "Siquirres, Cairo, Luisiana, 850 metros este del Bar Mi Tierra, casa verde con anaranjado, Limón, Costa Rica"
+        },
+        "tipo_marca": "marca de comercio",
+        "clases": [
+            14
+        ],
+        "descripcion": {
+            "14": "Joyería"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-08-19",
+        "fecha_publicacion": "2025-08-20",
+        "registrador": "Milena Marín Jiménez",
+        "codigo_interno": "IN2025985447"
+    },
+    {
+        "solicitud_numero": "2024-0012970",
+        "solicitante": {
+            "nombre": "Andrés Lee Tang",
+            "estado_civil": "soltero",
+            "cedula": "205410992",
+            "domicilio": "Ulloa, Distrito Barreal, Ofibodegas Barreal, Bodega Número 6, Heredia, Costa Rica"
+        },
+        "tipo_marca": "marca de comercio",
+        "clases": [
+            5
+        ],
+        "descripcion": {
+            "5": "Productos farmacéuticos y veterinarios, productos higiénicos para la medicina, alimentos dietéticos y sustancias para uso médico o veterinario, alimentos para bebés, suplementos alimenticios para humanos y animales, emplastos, material para apósitos, material para empastar los dientes y para improntas dentales, desinfectantes, preparaciones para la destrucción de animales dañinos, fungicidas, herbicidas"
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2024-12-18",
+        "fecha_publicacion": "2025-08-12",
+        "registrador": "Ildreth Araya Mesén",
+        "codigo_interno": "IN2025985464"
+    },
+    {
+        "solicitud_numero": "2025-0005006",
+        "solicitante": {
+            "nombre": "Penelope Monserrath Vindas Alfaro",
+            "estado_civil": "no especificado",
+            "cedula": "115230148",
+            "domicilio": "Costa Rica, San José, Escazú, San Rafael, Avenida Escazú, Edificio Doscientos Dos, Piso Cuatro, Oficina Cuatrocientos Dos, Bufete Strada Legal., San José, Costa Rica"
+        },
+        "tipo_marca": "Nombre Comercial",
+        "clases": [],
+        "descripcion": {
+            "general": "Un establecimiento comercial que comprende la educación y formación en ciclismo deportivo, así como, actividades de ciclismo, principalmente, los servicios de entretenimiento y entrenamiento de ciclismo deportivo y para el mantenimiento físico, la reserva de entradas y los servicios de reserva para eventos ciclísticos deportivos, ubicado en Costa Rica, San José, Escazú, San Rafael, Avenida Escazú, Edificio doscientos dos, piso cuatro, oficina cuatrocientos dos, bufete Strada Legal."
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-07-10",
+        "fecha_publicacion": "2025-07-21",
+        "registrador": "Viviana Quesada Morales",
+        "codigo_interno": "IN2025985527"
+    },
+    {
+        "solicitud_numero": "2025-0007935",
+        "solicitante": {
+            "nombre": "Daniel Soley Gutiérrez",
+            "estado_civil": "no especificado",
+            "cedula": "108190200",
+            "domicilio": "Costa Rica, San José, Escazú, Edificio Corporate Center Regus Piso 6, San José, Costa Rica"
+        },
+        "tipo_marca": "Nombre Comercial",
+        "clases": [],
+        "descripcion": {
+            "general": "Establecimiento comercial dedicado a: Diseño, ejecución, gestión, seguimiento y evaluación de programas y proyectos de cooperación al desarrollo, incluyendo cooperación bilateral, triangular o regional, en las áreas técnicas, económicas, científicas, educativas, culturales, ambientales, sanitarias, sociales y de fortalecimiento institucional; Asistencia técnica y transferencia de conocimientos, mediante el suministro de personal cualificado, expertos, capacitación y actividades de formación; Desarrollo de capacidades y fortalecimiento de actores del sector público, privado, sociedad civil y comunidades beneficiarias; Elaboración de estudios, diagnósticos, evaluaciones y consultorías en materia de desarrollo sostenible y cooperación internacional; Movilización, gestión y administración de recursos financieros y materiales, reembolsables o no reembolsables, para la ejecución de programas y proyectos de desarrollo; Promoción y difusión de iniciativas, alianzas estratégicas y actividades vinculadas a la cooperación internacional, en concordancia con la Agenda 2030 y los Objetivos de Desarrollo Sostenible (ODS). Ubicado en San José, Escazú, Edificio Corporate Center Regus Piso 6."
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-07-23",
+        "fecha_publicacion": "2025-08-20",
+        "registrador": "Grettel Solís Fernández",
+        "codigo_interno": "IN2025985544"
+    },
+    {
+        "solicitud_numero": "2025-0007883",
+        "solicitante": {
+            "nombre": "Daniel Eduardo Muñoz Herrera",
+            "estado_civil": "casado",
+            "cedula": "109390945",
+            "domicilio": "de la antigua AID setenta y cinco metros sur, SAN JOSÉ, Costa Rica"
+        },
+        "tipo_marca": "Señal de Publicidad Comercial",
+        "clases": [],
+        "descripcion": {
+            "general": "Para promocionar personaje Don Poly que representa a un constructor con un casco de protección con el nombre Polyacril, para promocionar los productos de la marca de servicios Polyacril, CI.35, que se refieren al servicio de venta de láminas de policarbonato y acrílicas y sus accesorios, instalación de dicha lámina de PVC, polímeros de carbón, todas láminas lisas y corrugadas, así como su importación y exportación, relacionado al registro 244949."
+        },
+        "reservas": "No hay",
+        "fecha_presentacion": "2025-07-23",
+        "fecha_publicacion": "2025-07-24",
+        "registrador": "Grettel Solís Fernández",
+        "codigo_interno": "IN2025985553"
+    },
+    {
+        "solicitud_numero": "2025-0008459",
+        "solicitante": {
+            "nombre": "Pablo José Sancho Quesada",
+            "estado_civil": "divorciado",
+            "cedula": "112670897",
+            "domicilio": "Paraíso, Llanos De Santa Lucia, Condominio Los Lagos Residencia Número 19, Cartago, Costa Rica"
+        },
+        "tipo_marca": "Nombre Comercial",
+        "clases": [],
+        "descripcion": {
+            "general": "Establecimiento comercial dedicado a la venta y comercialización de pollo asado, cerdo y mariscos. Ubicado en Cartago, El Guarco, Tejar, 250 metros este del restaurante El Quijongo."
+        },
+        "reservas": "Carbón oscuro, naranja, cobre, beige neutro y gris humo",
+        "fecha_presentacion": "2025-08-05",
+        "fecha_publicacion": "2025-08-18",
+        "registrador": "Sabrina Vanessa Loáiciga Pérez",
+        "codigo_interno": "IN2025985555"
+    }
+]
