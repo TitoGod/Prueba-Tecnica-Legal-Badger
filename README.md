@@ -1,7 +1,3 @@
-Claro, aquí tienes un ejemplo de README profesional y claro para tu repositorio de GitHub basado en tu estructura y objetivo:
-
----
-
 # Prueba Técnica Legal Badger
 
 Este repositorio contiene la implementación de una prueba técnica para **Legal Badger**, cuyo objetivo es extraer información de un archivo de texto plano (`.docx`), estructurarla en formato JSON y cargarla en una base de datos **PostgreSQL**.
@@ -29,11 +25,7 @@ Prueba Técnica Legal Badger/
 
 * Python 3.9+
 * PostgreSQL
-* Librerías de Python (instalables vía `pip`):
 
-```bash
-pip install -r requirements.txt
-```
 
 > Nota: Se recomienda crear un entorno virtual para manejar las dependencias.
 
